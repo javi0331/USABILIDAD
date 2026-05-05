@@ -172,7 +172,6 @@ Spotify destaca como una aplicación altamente usable, cumpliendo con la mayorí
 
 Puedes agregar imágenes para reforzar el análisis:
 
-```md
 ![Pantalla principal](c:\Users\Javier_RR\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{DE1389A3-C12A-4C01-911C-C473C888099C}.png)
-![Reproductor](URL_IMAGEN_2)
-![Playlist](URL_IMAGEN_3)
+![Reproductor](c:\Users\Javier_RR\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{D6738C81-9E49-48A0-AB8C-7C83BE16A15F}.png)
+![Playlist](c:\Users\Javier_RR\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{D7801198-C95B-4EFD-BCC8-DD15F44D9671}.png)
